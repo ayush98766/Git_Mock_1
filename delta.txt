@@ -1,0 +1,8 @@
+git checkout filename
+git reset filename
+git reset --soft commit id {P}
+git reset --mixed commit id {P}
+git reset --hard commit id {p}
+
+git revert  id
+
