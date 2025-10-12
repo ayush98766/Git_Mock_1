@@ -1,0 +1,7 @@
+1-insiligation 
+2- Configastion
+3- add wd
+4 - commit
+5 -connection
+6 -push
+7-pull
