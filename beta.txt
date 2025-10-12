@@ -1,4 +1,8 @@
-git branch
-git switch branch
-git  branch branchname 
+inisatggation 
+configation
+push 
+pull 
+connection 
+add wd 
+commit sa
  
