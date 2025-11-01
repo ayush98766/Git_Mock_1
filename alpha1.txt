@@ -1,0 +1,7 @@
+1.Insiliastion
+2.configaration
+3.Add working dec
+4.commit 
+5.conection
+6.push 
+7.pull
