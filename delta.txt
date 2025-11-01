@@ -1,0 +1,6 @@
+1.git checkout filename
+2.git reset filename
+3.git reset --soft id
+4.git reset --mixed id 
+5.git reset --hard id
+6.git revert id
