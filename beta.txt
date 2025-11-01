@@ -1,0 +1,5 @@
+1.git switch branchname
+2.git branch
+3.git config user.name
+4.git init
+5.git config user.email
